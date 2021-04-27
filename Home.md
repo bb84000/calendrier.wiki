@@ -10,6 +10,23 @@ Displays French Saints, holidays, seasons, moon phases, school holidays, sunrise
 ### INSTALLATION
 [Download archive](https://github.com/bb84000/calendrier/raw/main/calendrier.zip), extract and run Installcalendar.exe, then follow instructions of the setup program.
 
+### USAGE
+The program can be run at windows start and minimized, click the Settings button.
+
+In regular conditions, **Calendar** can run minimized in the system tray.
+It can onbly be closed by click on Quit button, or in the Quit item in the tray menu.
+
+### UNINSTALL
+Use control panel's program management system to uninstall the program.
+
+### NOTICE
+**Calendar** software can be used fee of charge.
+Use the program at your own risks. 
+OpenSSL license http://www.openssl.org .
+
+Sources are available on [GitHub](https://github.com/bb84000/calendrier)
+
+
 
 
 
