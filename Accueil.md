@@ -8,11 +8,11 @@ Saints français, jours fériés, saisons, lunaisons, vacances scolaires, lever 
 ![Calendrier](https://raw.githubusercontent.com/bb84000/calendrier/main/images/calendrier_fr.jpg)
 
 ### INSTALLATION
-[Télécharger l'archive](https://github.com/bb84000/calendrier/raw/main/calendrier.zip), l'extraire et exécuter Installcalendar.exe, puis suivre les instructions du programme d'installation.
+[Télécharger l'archive](https://github.com/bb84000/calendrier/raw/main/calendrier.zip), l'extraire et exécuter **Installcalendar.exe**, puis suivre les instructions du programme d'installation.
 
 ### UTILISATION
 Dans des conditions normales, **Calendrier** peut être minimisé dans la zone de notification. 
-Il ne peut être fermé que par un clic sur le bouton _Quitter_, ou sur l'item _Quitter_ du menu de l'icone dans la zone de notifications.
+Il ne peut être fermé que par un clic sur le bouton **Quitter**, ou sur l'item **Quitter** du menu de l’icône dans la zone de notifications.
 
 ### DESINSTALLATION
 Utiliser le système de gestion de programmes du panneau de configuration pour désinstaller le programme.
