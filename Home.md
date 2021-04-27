@@ -2,8 +2,11 @@
 
 Welcome !
 
-
+Perpetual calendar (1483 to 2100+) with a layout similar to french postmen almanach.
+Displays French Saints, holidays, seasons, moon phases, school holidays, sunrise and sunset (approx.) 
 
 ![Calendrier](https://raw.githubusercontent.com/bb84000/calendrier/main/images/calendrier_fr.jpg)
+
+
 
 
