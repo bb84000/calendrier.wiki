@@ -3,6 +3,7 @@
 Bienvenue !
 
 Calendrier perpétuel (1483 à 2100+).
+
 Saints français, jours fériés, saisons, lunaisons, vacances scolaires, lever et coucher du soleil (approx.)
 
 ![Calendrier](https://raw.githubusercontent.com/bb84000/calendrier/main/images/calendrier_fr.jpg)
@@ -19,6 +20,9 @@ Utiliser le système de gestion de programmes du panneau de configuration pour d
 
 ### NOTE
 Le logiciel **Calendrier** peut être utilisé librement.
+
 Utilisez **Calendrier** à vos risques et périls. 
+
 Licence OpenSSL http://www.openssl.org .
+
 Sources disponibles sur[GitHub](https://github.com/bb84000/calendrier)
