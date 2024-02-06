@@ -8,7 +8,9 @@ Displays French Saints, holidays, seasons, moon phases, school holidays, sunrise
 ![Calendrier](https://raw.githubusercontent.com/bb84000/calendrier/main/images/calendrier_fr.jpg)
 
 ### INSTALLATION
-[Download archive](https://github.com/bb84000/calendrier/raw/main/calendrier.zip), extract and run **Installcalendrier.exe**, then follow instructions of the setup program.
+[Download archive](https://github.com/bb84000/calendrier/raw/main/calendrier.zip).
+After the download, unlock the zip file (rigth click on the file in **File Explorer**, 
+in the menu, left click on "**Properties**", check the "**Unlock**" case and click th "**OK**" button.  Extract and run **Installcalendrier.exe**, then follow instructions of the setup program.
 
 ### USAGE
 The program can be run at windows start and minimized, click the Settings button.
